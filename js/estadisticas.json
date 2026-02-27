@@ -1,0 +1,271 @@
+{
+  "resumenGeneral": {
+    "totalUsuarios": 10,
+    "totalCursos": 8,
+    "totalInscripciones": 15,
+    "totalInstructores": 7,
+    "totalCategorias": 7,
+    "totalCalificaciones": 10,
+    "fechaActualizacion": "2024-03-15"
+  },
+  "estadisticasCursos": {
+    "cursosMasPopulares": [
+      {
+        "cursoId": "programacion",
+        "titulo": "Programación Web",
+        "inscripciones": 2,
+        "calificacionPromedio": 4.0,
+        "porcentajeCompletado": 50
+      },
+      {
+        "cursoId": "marketing-digital",
+        "titulo": "Marketing Digital",
+        "inscripciones": 2,
+        "calificacionPromedio": 0,
+        "porcentajeCompletado": 0
+      },
+      {
+        "cursoId": "diseno-grafico",
+        "titulo": "Diseño Gráfico",
+        "inscripciones": 2,
+        "calificacionPromedio": 3.5,
+        "porcentajeCompletado": 35
+      },
+      {
+        "cursoId": "redes-sociales",
+        "titulo": "Redes Sociales",
+        "inscripciones": 2,
+        "calificacionPromedio": 5.0,
+        "porcentajeCompletado": 100
+      },
+      {
+        "cursoId": "excel-avanzado",
+        "titulo": "Excel Avanzado",
+        "inscripciones": 1,
+        "calificacionPromedio": 5.0,
+        "porcentajeCompletado": 100
+      }
+    ],
+    "cursosCompletados": [
+      "redes-sociales",
+      "excel-avanzado",
+      "fotografia-digital",
+      "impresion-3d"
+    ],
+    "cursosEnProgreso": [
+      "programacion",
+      "marketing-digital",
+      "diseno-grafico",
+      "fotografia-digital",
+      "ingles-basico",
+      "impresion-3d"
+    ]
+  },
+  "estadisticasUsuarios": {
+    "usuariosActivos": 10,
+    "usuariosNuevosEsteMes": 3,
+    "usuariosConMasCursos": [
+      {
+        "usuarioId": "user001",
+        "nombre": "Ana García",
+        "cursosInscritos": 2,
+        "cursosCompletados": 1
+      },
+      {
+        "usuarioId": "user002",
+        "nombre": "Carlos Pérez",
+        "cursosInscritos": 2,
+        "cursosCompletados": 0
+      },
+      {
+        "usuarioId": "user010",
+        "nombre": "Camila Fernández",
+        "cursosInscritos": 2,
+        "cursosCompletados": 0
+      }
+    ],
+    "distribucionPorEdad": {
+      "18-25": 3,
+      "26-35": 4,
+      "36-45": 2,
+      "46+": 1
+    },
+    "distribucionPorGenero": {
+      "Femenino": 6,
+      "Masculino": 4
+    }
+  },
+  "estadisticasInstructores": {
+    "instructoresActivos": 7,
+    "instructorMasPopular": {
+      "instructorId": "inst001",
+      "nombre": "Dr. Alejandro González",
+      "totalEstudiantes": 1250,
+      "calificacion": 4.8
+    },
+    "instructorMejorCalificado": {
+      "instructorId": "inst002",
+      "nombre": "Lic. María Rodríguez",
+      "calificacion": 4.9,
+      "totalEstudiantes": 980
+    },
+    "especialidadesMasDemandadas": [
+      "Programación Web",
+      "Marketing Digital",
+      "Diseño Gráfico"
+    ]
+  },
+  "estadisticasFinancieras": {
+    "ingresosTotales": 142000,
+    "ingresosEsteMes": 42000,
+    "promedioPorCurso": 9467,
+    "metodosPagoMasUsados": [
+      {
+        "metodo": "Tarjeta",
+        "cantidad": 6,
+        "porcentaje": 40
+      },
+      {
+        "metodo": "MercadoPago",
+        "cantidad": 4,
+        "porcentaje": 27
+      },
+      {
+        "metodo": "Transferencia",
+        "cantidad": 3,
+        "porcentaje": 20
+      },
+      {
+        "metodo": "PayPal",
+        "cantidad": 2,
+        "porcentaje": 13
+      }
+    ],
+    "descuentosAplicados": 1000,
+    "cursosMasVendidos": [
+      {
+        "cursoId": "programacion",
+        "titulo": "Programación Web",
+        "ventas": 2,
+        "ingresos": 24000
+      },
+      {
+        "cursoId": "diseno-grafico",
+        "titulo": "Diseño Gráfico",
+        "ventas": 2,
+        "ingresos": 30000
+      },
+      {
+        "cursoId": "marketing-digital",
+        "titulo": "Marketing Digital",
+        "ventas": 2,
+        "ingresos": 20000
+      }
+    ]
+  },
+  "estadisticasCategorias": {
+    "categoriaMasPopular": {
+      "categoriaId": "marketing",
+      "nombre": "Marketing Digital",
+      "estudiantesInscritos": 1870,
+      "totalCursos": 2
+    },
+    "categoriaConMasCursos": {
+      "categoriaId": "tecnologia",
+      "nombre": "Tecnología",
+      "totalCursos": 2,
+      "estudiantesInscritos": 1570
+    },
+    "distribucionPorCategoria": [
+      {
+        "categoriaId": "marketing",
+        "nombre": "Marketing Digital",
+        "porcentaje": 30
+      },
+      {
+        "categoriaId": "tecnologia",
+        "nombre": "Tecnología",
+        "porcentaje": 25
+      },
+      {
+        "categoriaId": "diseno",
+        "nombre": "Diseño y Creatividad",
+        "porcentaje": 20
+      },
+      {
+        "categoriaId": "productividad",
+        "nombre": "Productividad",
+        "porcentaje": 15
+      },
+      {
+        "categoriaId": "idiomas",
+        "nombre": "Idiomas",
+        "porcentaje": 10
+      }
+    ]
+  },
+  "estadisticasCalificaciones": {
+    "calificacionPromedioGeneral": 4.6,
+    "totalCalificaciones": 10,
+    "distribucionCalificaciones": {
+      "5 estrellas": 6,
+      "4 estrellas": 3,
+      "3 estrellas": 1,
+      "2 estrellas": 0,
+      "1 estrella": 0
+    },
+    "cursosMejorCalificados": [
+      {
+        "cursoId": "redes-sociales",
+        "titulo": "Redes Sociales",
+        "calificacionPromedio": 5.0,
+        "totalCalificaciones": 2
+      },
+      {
+        "cursoId": "excel-avanzado",
+        "titulo": "Excel Avanzado",
+        "calificacionPromedio": 5.0,
+        "totalCalificaciones": 1
+      },
+      {
+        "cursoId": "fotografia-digital",
+        "titulo": "Fotografía Digital",
+        "calificacionPromedio": 5.0,
+        "totalCalificaciones": 1
+      }
+    ],
+    "aspectosMejorEvaluados": [
+      {
+        "aspecto": "profesor",
+        "calificacionPromedio": 4.9
+      },
+      {
+        "aspecto": "practico",
+        "calificacionPromedio": 4.7
+      },
+      {
+        "aspecto": "contenido",
+        "calificacionPromedio": 4.6
+      }
+    ]
+  },
+  "tendencias": {
+    "crecimientoUsuarios": {
+      "enero": 2,
+      "febrero": 5,
+      "marzo": 3
+    },
+    "cursosMasBuscados": [
+      "programacion",
+      "marketing-digital",
+      "diseno-grafico"
+    ],
+    "palabrasClavePopulares": [
+      "desarrollo web",
+      "redes sociales",
+      "diseño gráfico",
+      "excel",
+      "fotografía"
+    ]
+  }
+} 

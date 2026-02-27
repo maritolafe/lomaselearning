@@ -1,0 +1,270 @@
+[
+  {
+    "id": "programacion",
+    "img": "curso1.jpg",
+    "imgHeader": "curso1-header.jpg",
+    "titulo": "Programación Web",
+    "subtitulo": "¡Conviértete en desarrollador web profesional!",
+    "descripcion": "Aprende a crear sitios y aplicaciones web modernas desde cero, usando las tecnologías más demandadas del mercado.",
+    "publico": "Personas sin experiencia previa o con conocimientos básicos que quieran trabajar en desarrollo web.",
+    "diferencial": "Clases prácticas, proyectos reales y acompañamiento de tutores expertos.",
+    "contenidos": [
+      "HTML5, CSS3 y JavaScript",
+      "Frameworks modernos (Bootstrap, React)",
+      "Consumo de APIs y manejo de datos",
+      "Despliegue en la nube"
+    ],
+    "modalidad": "Online en vivo",
+    "duracion": "8 semanas",
+    "inicio": "15 de Julio 2024",
+    "certificacion": "Certificado digital",
+    "precio": "$12.000",
+    "formasPago": [
+      "visa.png",
+      "mastercard.png",
+      "mercadopago.png",
+      "paypal.png"
+    ],
+    "testimonios": [
+      {
+        "texto": "Este curso me permitió conseguir mi primer trabajo en tecnología. ¡Muy recomendable!",
+        "autor": "Ana G., ex alumna"
+      },
+      {
+        "texto": "Los profesores siempre estuvieron atentos a mis dudas y el material es excelente.",
+        "autor": "Carlos P., alumno"
+      }
+    ]
+  },
+  {
+    "id": "marketing-digital",
+    "img": "curso1.jpg",
+    "imgHeader": "curso2-header.jpg",
+    "titulo": "Marketing Digital",
+    "subtitulo": "Domina las estrategias digitales que usan las grandes marcas.",
+    "descripcion": "Aprende a crear campañas efectivas en redes sociales, email y Google Ads para potenciar cualquier negocio.",
+    "publico": "Emprendedores, estudiantes y profesionales que quieran mejorar su presencia online.",
+    "diferencial": "Casos reales, herramientas actuales y acceso a recursos premium.",
+    "contenidos": [
+      "Redes sociales y community management",
+      "Publicidad en Google y Facebook",
+      "Email marketing y automatización",
+      "Analítica y métricas"
+    ],
+    "modalidad": "Online a tu ritmo",
+    "duracion": "6 semanas",
+    "inicio": "1 de Agosto 2024",
+    "certificacion": "Certificado digital",
+    "precio": "$10.000",
+    "formasPago": [
+      "visa.png",
+      "mastercard.png",
+      "mercadopago.png",
+      "paypal.png"
+    ],
+    "testimonios": [
+      {
+        "texto": "Apliqué lo aprendido y tripliqué las ventas de mi emprendimiento.",
+        "autor": "Lucía M., emprendedora"
+      }
+    ]
+  },
+  {
+    "id": "diseno-grafico",
+    "imgHeader": "curso3-header.jpg",
+    "img": "curso1.jpg",
+    "titulo": "Diseño Gráfico",
+    "subtitulo": "¡Crea diseños profesionales que impacten!",
+    "descripcion": "Aprende a diseñar logos, folletos, banners y todo tipo de material gráfico con las herramientas más utilizadas en la industria.",
+    "publico": "Personas creativas que quieran aprender diseño gráfico desde cero o mejorar sus habilidades.",
+    "diferencial": "Proyectos reales, feedback personalizado y acceso a recursos premium de diseño.",
+    "contenidos": [
+      "Adobe Photoshop e Illustrator",
+      "Teoría del color y tipografía",
+      "Diseño de logos y branding",
+      "Diseño para redes sociales"
+    ],
+    "modalidad": "Online en vivo",
+    "duracion": "10 semanas",
+    "inicio": "20 de Julio 2024",
+    "certificacion": "Certificado digital",
+    "precio": "$15.000",
+    "formasPago": [
+      "visa.png",
+      "mastercard.png",
+      "mercadopago.png",
+      "paypal.png"
+    ],
+    "testimonios": [
+      {
+        "texto": "Ahora diseño para clientes reales y gano dinero extra. ¡Excelente curso!",
+        "autor": "María L., diseñadora freelance"
+      }
+    ]
+  },
+  {
+    "id": "excel-avanzado",
+    "img": "curso1.jpg",
+    "imgHeader": "curso1-header.jpg",
+    "titulo": "Excel Avanzado",
+    "subtitulo": "¡Domina Excel como un profesional!",
+    "descripcion": "Aprende fórmulas avanzadas, macros, tablas dinámicas y automatización para optimizar tu trabajo diario.",
+    "publico": "Profesionales que usan Excel regularmente y quieren mejorar su productividad.",
+    "diferencial": "Casos prácticos reales, plantillas descargables y soporte continuo.",
+    "contenidos": [
+      "Fórmulas avanzadas y funciones",
+      "Tablas dinámicas y gráficos",
+      "Macros y VBA básico",
+      "Automatización de procesos"
+    ],
+    "modalidad": "Online a tu ritmo",
+    "duracion": "5 semanas",
+    "inicio": "10 de Agosto 2024",
+    "certificacion": "Certificado digital",
+    "precio": "$8.000",
+    "formasPago": [
+      "visa.png",
+      "mastercard.png",
+      "mercadopago.png",
+      "paypal.png"
+    ],
+    "testimonios": [
+      {
+        "texto": "Reduje mi tiempo de trabajo a la mitad con lo que aprendí.",
+        "autor": "Roberto S., analista financiero"
+      }
+    ]
+  },
+  {
+    "id": "fotografia-digital",
+    "img": "curso1.jpg",
+    "imgHeader": "curso2-header.jpg",
+    "titulo": "Fotografía Digital",
+    "subtitulo": "¡Captura momentos únicos con tu cámara!",
+    "descripcion": "Aprende técnicas de composición, iluminación y edición para crear fotografías profesionales.",
+    "publico": "Aficionados a la fotografía que quieren mejorar sus habilidades técnicas.",
+    "diferencial": "Prácticas con feedback, salidas fotográficas y acceso a equipos profesionales.",
+    "contenidos": [
+      "Composición y reglas básicas",
+      "Iluminación natural y artificial",
+      "Edición con Lightroom",
+      "Fotografía de retrato y paisaje"
+    ],
+    "modalidad": "Híbrido (online + presencial)",
+    "duracion": "7 semanas",
+    "inicio": "25 de Julio 2024",
+    "certificacion": "Certificado digital",
+    "precio": "$12.000",
+    "formasPago": [
+      "visa.png",
+      "mastercard.png",
+      "mercadopago.png",
+      "paypal.png"
+    ],
+    "testimonios": [
+      {
+        "texto": "Ahora vendo mis fotos y tengo mi propio estudio.",
+        "autor": "Diego R., fotógrafo profesional"
+      }
+    ]
+  },
+  {
+    "id": "ingles-basico",
+    "img": "curso1.jpg",
+    "imgHeader": "curso3-header.jpg",
+    "titulo": "Inglés Básico",
+    "subtitulo": "¡Aprende inglés de forma práctica y divertida!",
+    "descripcion": "Desarrolla las habilidades básicas de comunicación en inglés para el trabajo y viajes.",
+    "publico": "Personas que quieren aprender inglés desde cero o mejorar su nivel básico.",
+    "diferencial": "Método conversacional, profesores nativos y práctica constante.",
+    "contenidos": [
+      "Gramática básica y vocabulario",
+      "Conversación y pronunciación",
+      "Inglés para viajes y trabajo",
+      "Comprensión auditiva"
+    ],
+    "modalidad": "Online en vivo",
+    "duracion": "12 semanas",
+    "inicio": "5 de Agosto 2024",
+    "certificacion": "Certificado digital",
+    "precio": "$18.000",
+    "formasPago": [
+      "visa.png",
+      "mastercard.png",
+      "mercadopago.png",
+      "paypal.png"
+    ],
+    "testimonios": [
+      {
+        "texto": "Pude comunicarme en mi viaje a Estados Unidos sin problemas.",
+        "autor": "Sofía C., viajera"
+      }
+    ]
+  },
+  {
+    "id": "redes-sociales",
+    "img": "curso1.jpg",
+    "imgHeader": "curso1-header.jpg",
+    "titulo": "Redes Sociales",
+    "subtitulo": "¡Potencia tu presencia en redes sociales!",
+    "descripcion": "Aprende a crear contenido viral, gestionar comunidades y monetizar tus redes sociales.",
+    "publico": "Influencers, emprendedores y profesionales que quieren mejorar su presencia digital.",
+    "diferencial": "Herramientas actuales, casos de éxito y estrategias probadas.",
+    "contenidos": [
+      "Creación de contenido viral",
+      "Gestión de comunidades",
+      "Monetización y publicidad",
+      "Analytics y métricas"
+    ],
+    "modalidad": "Online a tu ritmo",
+    "duracion": "4 semanas",
+    "inicio": "15 de Agosto 2024",
+    "certificacion": "Certificado digital",
+    "precio": "$6.000",
+    "formasPago": [
+      "visa.png",
+      "mastercard.png",
+      "mercadopago.png",
+      "paypal.png"
+    ],
+    "testimonios": [
+      {
+        "texto": "Pasé de 100 a 10,000 seguidores en solo 2 meses.",
+        "autor": "Valentina P., influencer"
+      }
+    ]
+  },
+  {
+    "id": "impresion-3d",
+    "img": "curso1.jpg",
+    "imgHeader": "curso2-header.jpg",
+    "titulo": "Impresión 3D",
+    "subtitulo": "¡Imprime tus ideas en 3D!",
+    "descripcion": "Aprende a diseñar e imprimir objetos 3D desde cero, desde la idea hasta el producto final.",
+    "publico": "Diseñadores, ingenieros y aficionados a la tecnología que quieren aprender impresión 3D.",
+    "diferencial": "Acceso a impresoras 3D, software profesional y proyectos prácticos.",
+    "contenidos": [
+      "Diseño 3D con Tinkercad y Fusion 360",
+      "Configuración de impresoras 3D",
+      "Materiales y técnicas de impresión",
+      "Post-procesado y acabados"
+    ],
+    "modalidad": "Presencial",
+    "duracion": "2 días",
+    "inicio": "30 de Julio 2024",
+    "certificacion": "Certificado digital",
+    "precio": "$4.000",
+    "formasPago": [
+      "visa.png",
+      "mastercard.png",
+      "mercadopago.png",
+      "paypal.png"
+    ],
+    "testimonios": [
+      {
+        "texto": "Ahora imprimo piezas para mi negocio y ahorro mucho dinero.",
+        "autor": "Lucas M., emprendedor"
+      }
+    ]
+  }
+]

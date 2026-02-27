@@ -1,0 +1,254 @@
+[
+  {
+    "id": "cal001",
+    "usuarioId": "user003",
+    "cursoId": "redes-sociales",
+    "inscripcionId": "insc006",
+    "calificacion": 5,
+    "comentario": "Excelente curso, muy práctico y útil para mi emprendimiento. Los profesores son muy atentos y el material es de calidad.",
+    "fecha": "2024-03-05",
+    "estado": "aprobado",
+    "categorias": ["contenido", "profesor", "practico"],
+    "aspectos": {
+      "contenido": 5,
+      "profesor": 5,
+      "practico": 5,
+      "material": 5,
+      "soporte": 5
+    },
+    "recomendaria": true,
+    "util": 12,
+    "noUtil": 0
+  },
+  {
+    "id": "cal002",
+    "usuarioId": "user004",
+    "cursoId": "excel-avanzado",
+    "inscripcionId": "insc007",
+    "calificacion": 5,
+    "comentario": "Reduje mi tiempo de trabajo a la mitad con lo que aprendí. Las macros y automatización son increíbles.",
+    "fecha": "2024-02-28",
+    "estado": "aprobado",
+    "categorias": ["productividad", "practico", "profesor"],
+    "aspectos": {
+      "contenido": 5,
+      "profesor": 5,
+      "practico": 5,
+      "material": 4,
+      "soporte": 5
+    },
+    "recomendaria": true,
+    "util": 8,
+    "noUtil": 0
+  },
+  {
+    "id": "cal003",
+    "usuarioId": "user006",
+    "cursoId": "fotografia-digital",
+    "inscripcionId": "insc010",
+    "calificacion": 5,
+    "comentario": "Ahora vendo mis fotos y tengo mi propio estudio. El curso me dio las herramientas necesarias para profesionalizarme.",
+    "fecha": "2024-02-20",
+    "estado": "aprobado",
+    "categorias": ["profesional", "practico", "contenido"],
+    "aspectos": {
+      "contenido": 5,
+      "profesor": 5,
+      "practico": 5,
+      "material": 5,
+      "soporte": 4
+    },
+    "recomendaria": true,
+    "util": 15,
+    "noUtil": 0
+  },
+  {
+    "id": "cal004",
+    "usuarioId": "user008",
+    "cursoId": "redes-sociales",
+    "inscripcionId": "insc012",
+    "calificacion": 5,
+    "comentario": "Pasé de 100 a 10,000 seguidores en solo 2 meses. Las estrategias que enseñan realmente funcionan.",
+    "fecha": "2024-03-01",
+    "estado": "aprobado",
+    "categorias": ["resultados", "estrategias", "practico"],
+    "aspectos": {
+      "contenido": 5,
+      "profesor": 5,
+      "practico": 5,
+      "material": 5,
+      "soporte": 5
+    },
+    "recomendaria": true,
+    "util": 20,
+    "noUtil": 0
+  },
+  {
+    "id": "cal005",
+    "usuarioId": "user009",
+    "cursoId": "impresion-3d",
+    "inscripcionId": "insc013",
+    "calificacion": 4,
+    "comentario": "Ahora imprimo piezas para mi negocio y ahorro mucho dinero. El curso es muy completo, aunque faltó más práctica con diferentes materiales.",
+    "fecha": "2024-02-15",
+    "estado": "aprobado",
+    "categorias": ["emprendimiento", "practico", "materiales"],
+    "aspectos": {
+      "contenido": 4,
+      "profesor": 5,
+      "practico": 4,
+      "material": 3,
+      "soporte": 5
+    },
+    "recomendaria": true,
+    "util": 6,
+    "noUtil": 1
+  },
+  {
+    "id": "cal006",
+    "usuarioId": "user001",
+    "cursoId": "programacion",
+    "inscripcionId": "insc001",
+    "calificacion": 4,
+    "comentario": "El curso está muy bien estructurado y el profesor explica muy claramente. Me hubiera gustado más práctica con proyectos reales.",
+    "fecha": "2024-03-10",
+    "estado": "aprobado",
+    "categorias": ["estructura", "profesor", "practica"],
+    "aspectos": {
+      "contenido": 4,
+      "profesor": 5,
+      "practico": 3,
+      "material": 4,
+      "soporte": 5
+    },
+    "recomendaria": true,
+    "util": 4,
+    "noUtil": 0
+  },
+  {
+    "id": "cal007",
+    "usuarioId": "user002",
+    "cursoId": "diseno-grafico",
+    "inscripcionId": "insc003",
+    "calificacion": 4,
+    "comentario": "Excelente curso para aprender diseño gráfico desde cero. Los proyectos son muy útiles para el portfolio.",
+    "fecha": "2024-03-08",
+    "estado": "aprobado",
+    "categorias": ["portfolio", "proyectos", "basico"],
+    "aspectos": {
+      "contenido": 5,
+      "profesor": 4,
+      "practico": 4,
+      "material": 5,
+      "soporte": 4
+    },
+    "recomendaria": true,
+    "util": 7,
+    "noUtil": 0
+  },
+  {
+    "id": "cal008",
+    "usuarioId": "user005",
+    "cursoId": "diseno-grafico",
+    "inscripcionId": "insc009",
+    "calificacion": 3,
+    "comentario": "El curso está bien, pero esperaba más contenido avanzado. Para principiantes está perfecto.",
+    "fecha": "2024-03-05",
+    "estado": "aprobado",
+    "categorias": ["basico", "principiantes", "contenido"],
+    "aspectos": {
+      "contenido": 3,
+      "profesor": 4,
+      "practico": 4,
+      "material": 4,
+      "soporte": 4
+    },
+    "recomendaria": true,
+    "util": 2,
+    "noUtil": 1
+  },
+  {
+    "id": "cal009",
+    "usuarioId": "user007",
+    "cursoId": "ingles-basico",
+    "inscripcionId": "insc005",
+    "calificacion": 4,
+    "comentario": "La profesora es nativa y eso se nota. El método conversacional es muy efectivo para aprender.",
+    "fecha": "2024-03-12",
+    "estado": "aprobado",
+    "categorias": ["nativo", "conversacional", "profesor"],
+    "aspectos": {
+      "contenido": 4,
+      "profesor": 5,
+      "practico": 4,
+      "material": 4,
+      "soporte": 4
+    },
+    "recomendaria": true,
+    "util": 3,
+    "noUtil": 0
+  },
+  {
+    "id": "cal010",
+    "usuarioId": "user003",
+    "cursoId": "ingles-basico",
+    "inscripcionId": "insc005",
+    "calificacion": 5,
+    "comentario": "Pude comunicarme en mi viaje a Estados Unidos sin problemas. El curso me dio la confianza necesaria.",
+    "fecha": "2024-03-13",
+    "estado": "aprobado",
+    "categorias": ["viajes", "confianza", "practico"],
+    "aspectos": {
+      "contenido": 5,
+      "profesor": 5,
+      "practico": 5,
+      "material": 5,
+      "soporte": 5
+    },
+    "recomendaria": true,
+    "util": 9,
+    "noUtil": 0
+  },
+  {
+    "id": "cal011",
+    "usuarioId": "user004",
+    "cursoId": "impresion-3d",
+    "inscripcionId": "insc008",
+    "calificacion": null,
+    "comentario": null,
+    "fecha": null,
+    "estado": "pendiente",
+    "categorias": [],
+    "aspectos": {
+      "contenido": null,
+      "profesor": null,
+      "practico": null,
+      "material": null,
+      "soporte": null
+    },
+    "recomendaria": null,
+    "util": 0,
+    "noUtil": 0
+  },
+  {
+    "id": "cal012",
+    "usuarioId": "user010",
+    "cursoId": "programacion",
+    "inscripcionId": "insc014",
+    "calificacion": null,
+    "comentario": null,
+    "fecha": null,
+    "estado": "pendiente",
+    "categorias": [],
+    "aspectos": {
+      "contenido": null,
+      "profesor": null,
+      "practico": null,
+      "material": null,
+      "soporte": null
+    },
+    "recomendaria": null,
+    "util": 0,
+    "noUtil": 0
+  }
+] 

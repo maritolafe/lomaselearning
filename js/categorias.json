@@ -1,0 +1,163 @@
+[
+  {
+    "id": "tecnologia",
+    "nombre": "Tecnología",
+    "descripcion": "Cursos relacionados con programación, desarrollo web y tecnologías emergentes",
+    "icono": "💻",
+    "color": "#007bff",
+    "cursos": ["programacion", "impresion-3d"],
+    "totalCursos": 2,
+    "estudiantesInscritos": 1570,
+    "popularidad": "alta",
+    "subcategorias": [
+      {
+        "id": "programacion",
+        "nombre": "Programación",
+        "descripcion": "Lenguajes de programación y desarrollo de software"
+      },
+      {
+        "id": "tecnologias-emergentes",
+        "nombre": "Tecnologías Emergentes",
+        "descripcion": "Impresión 3D, IA, Blockchain y más"
+      }
+    ]
+  },
+  {
+    "id": "marketing",
+    "nombre": "Marketing Digital",
+    "descripcion": "Estrategias de marketing online, redes sociales y publicidad digital",
+    "icono": "📱",
+    "color": "#28a745",
+    "cursos": ["marketing-digital", "redes-sociales"],
+    "totalCursos": 2,
+    "estudiantesInscritos": 1870,
+    "popularidad": "muy alta",
+    "subcategorias": [
+      {
+        "id": "estrategias-digitales",
+        "nombre": "Estrategias Digitales",
+        "descripcion": "Marketing digital y publicidad online"
+      },
+      {
+        "id": "redes-sociales",
+        "nombre": "Redes Sociales",
+        "descripcion": "Gestión de comunidades y contenido viral"
+      }
+    ]
+  },
+  {
+    "id": "diseno",
+    "nombre": "Diseño y Creatividad",
+    "descripcion": "Diseño gráfico, fotografía y herramientas creativas",
+    "icono": "🎨",
+    "color": "#dc3545",
+    "cursos": ["diseno-grafico", "fotografia-digital"],
+    "totalCursos": 2,
+    "estudiantesInscritos": 1400,
+    "popularidad": "alta",
+    "subcategorias": [
+      {
+        "id": "diseno-grafico",
+        "nombre": "Diseño Gráfico",
+        "descripcion": "Herramientas de diseño y branding"
+      },
+      {
+        "id": "fotografia",
+        "nombre": "Fotografía",
+        "descripcion": "Técnicas fotográficas y edición"
+      }
+    ]
+  },
+  {
+    "id": "productividad",
+    "nombre": "Productividad",
+    "descripcion": "Herramientas y técnicas para mejorar la eficiencia laboral",
+    "icono": "⚡",
+    "color": "#ffc107",
+    "cursos": ["excel-avanzado"],
+    "totalCursos": 1,
+    "estudiantesInscritos": 1200,
+    "popularidad": "media",
+    "subcategorias": [
+      {
+        "id": "herramientas-ofimatica",
+        "nombre": "Herramientas de Oficina",
+        "descripcion": "Excel, Word, PowerPoint y más"
+      },
+      {
+        "id": "automatizacion",
+        "nombre": "Automatización",
+        "descripcion": "Macros, VBA y procesos automatizados"
+      }
+    ]
+  },
+  {
+    "id": "idiomas",
+    "nombre": "Idiomas",
+    "descripcion": "Cursos de idiomas para comunicación internacional",
+    "icono": "🌍",
+    "color": "#17a2b8",
+    "cursos": ["ingles-basico"],
+    "totalCursos": 1,
+    "estudiantesInscritos": 890,
+    "popularidad": "alta",
+    "subcategorias": [
+      {
+        "id": "ingles",
+        "nombre": "Inglés",
+        "descripcion": "Inglés básico, intermedio y avanzado"
+      },
+      {
+        "id": "otros-idiomas",
+        "nombre": "Otros Idiomas",
+        "descripcion": "Portugués, francés, alemán y más"
+      }
+    ]
+  },
+  {
+    "id": "emprendimiento",
+    "nombre": "Emprendimiento",
+    "descripcion": "Cursos para desarrollar habilidades empresariales",
+    "icono": "🚀",
+    "color": "#6f42c1",
+    "cursos": [],
+    "totalCursos": 0,
+    "estudiantesInscritos": 0,
+    "popularidad": "baja",
+    "subcategorias": [
+      {
+        "id": "planificacion-negocios",
+        "nombre": "Planificación de Negocios",
+        "descripcion": "Modelos de negocio y planificación estratégica"
+      },
+      {
+        "id": "finanzas-personales",
+        "nombre": "Finanzas Personales",
+        "descripcion": "Gestión financiera y inversiones"
+      }
+    ]
+  },
+  {
+    "id": "salud-bienestar",
+    "nombre": "Salud y Bienestar",
+    "descripcion": "Cursos sobre salud mental, fitness y bienestar personal",
+    "icono": "💪",
+    "color": "#e83e8c",
+    "cursos": [],
+    "totalCursos": 0,
+    "estudiantesInscritos": 0,
+    "popularidad": "baja",
+    "subcategorias": [
+      {
+        "id": "fitness",
+        "nombre": "Fitness",
+        "descripcion": "Ejercicios y rutinas de entrenamiento"
+      },
+      {
+        "id": "meditacion",
+        "nombre": "Meditación",
+        "descripcion": "Técnicas de relajación y mindfulness"
+      }
+    ]
+  }
+] 
