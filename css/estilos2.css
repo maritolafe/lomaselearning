@@ -1,27 +1,146 @@
-body {
-    font-family: 'Segoe UI', Arial, sans-serif;
-    background: #f8f9fa;
-    color: #222;
+:root {
+    --fi-primary: #3B24C8;
+    --fi-blue: #233DFF;
+    --fi-light-blue: #6B7CFF;
+    --fi-gray: #868686;
+    --fi-black: #000000;
+    --fi-white: #FFFFFF;
+    --bs-primary: var(--fi-primary);
+    --bs-primary-rgb: 59, 36, 200;
+    --bs-success: var(--fi-primary);
+    --bs-success-rgb: 59, 36, 200;
+    --bs-dark: var(--fi-primary);
+    --bs-dark-rgb: 59, 36, 200;
+    --bs-light: var(--fi-white);
+    --bs-light-rgb: 255, 255, 255;
+    --bs-link-color: var(--fi-primary);
+    --bs-link-color-rgb: 59, 36, 200;
+  }
+
+  body {
+    font-family: "Poppins", sans-serif;
+    background: var(--fi-white);
+    color: var(--fi-black);
+  }
+
+  .btn-primary,
+  .btn-success,
+  .bg-dark,
+  .alert-success {
+    background-color: var(--fi-primary) !important;
+    border-color: var(--fi-primary) !important;
+    color: var(--fi-white) !important;
+  }
+
+  .btn-light {
+    background-color: var(--fi-white) !important;
+    border-color: var(--fi-white) !important;
+    color: var(--fi-primary) !important;
   }
   
+  :focus-visible {
+    outline: 3px solid var(--fi-light-blue);
+    outline-offset: 3px;
+  }
+
+  .form-control:focus,
+  .form-select:focus {
+    border-color: var(--fi-primary);
+    box-shadow: 0 0 0 0.2rem rgb(107 124 255 / 28%);
+  }
+
+  .btn-primary,
+  .btn-success {
+    border-radius: 6px;
+    transition: background-color 180ms ease, border-color 180ms ease;
+    cursor: pointer;
+  }
+
+  .btn-primary:hover,
+  .btn-success:hover {
+    background-color: var(--fi-blue) !important;
+    border-color: var(--fi-blue) !important;
+  }
+
   .curso-header {
     min-height: 320px;
-    background: url('curso-header.jpg') center/cover no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: var(--fi-primary);
     padding: 80px 0 60px 0;
-    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    box-shadow: none;
+    position: relative;
+    isolation: isolate;
   }
+
+  .curso-header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: rgb(0 0 0 / 35%);
+  }
+
   .curso-header .container {
-    background: rgba(0,0,0,0.45);
-    border-radius: 18px;
+    background: rgb(59 36 200 / 90%);
+    border-radius: 8px;
     padding: 2.5rem 1.5rem;
+  }
+
+  .curso-header h1,
+  .curso-header p {
+    color: var(--fi-white);
+  }
+
+  .curso-header .btn-primary {
+    background-color: var(--fi-white) !important;
+    border-color: var(--fi-white) !important;
+    color: var(--fi-primary) !important;
+  }
+
+  .curso-header .btn-primary:hover,
+  .curso-header .btn-primary:focus-visible {
+    background-color: var(--fi-light-blue) !important;
+    border-color: var(--fi-light-blue) !important;
+    color: var(--fi-black) !important;
   }
   
   h1, h2, h3, h4, h5 {
+    font-family: "Poppins", sans-serif;
     font-weight: 700;
+    color: var(--fi-primary);
+  }
+
+  button,
+  input,
+  select,
+  textarea,
+  .btn {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    cursor: pointer;
   }
   
   section {
     margin-bottom: 0;
+  }
+
+  .descripcion,
+  .aprendizaje,
+  .info-curso,
+  .precio-pago,
+  .testimonios,
+  .contacto {
+    padding-block: 3rem !important;
+  }
+
+  .descripcion p,
+  .descripcion li,
+  .aprendizaje li,
+  .info-curso p,
+  .testimonios p {
+    color: var(--fi-black);
   }
   
   .descripcion ul {
@@ -34,14 +153,15 @@ body {
   }
   
   .info-curso .card {
-    border: none;
-    background: #fff;
-    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    border: 1px solid rgb(134 134 134 / 35%);
+    border-radius: 8px;
+    background: var(--fi-white);
+    box-shadow: 0 6px 18px rgb(0 0 0 / 8%);
     margin-bottom: 1rem;
   }
   
   .precio-pago .display-4 {
-    color: #0d6efd;
+    color: var(--fi-primary);
   }
   
   .precio-pago img {
@@ -51,20 +171,20 @@ body {
   }
   
   .testimonios blockquote {
-    background: #fff;
-    border-left: 5px solid #0d6efd;
+    background: var(--fi-white);
+    border-left: 5px solid var(--fi-primary);
     padding: 1.5rem 2rem;
-    border-radius: 12px;
+    border-radius: 8px;
     margin-bottom: 2rem;
-    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    box-shadow: none;
   }
   
   .cta-final {
-    background: linear-gradient(90deg, #0d6efd 60%, #0dcaf0 100%);
+    background: var(--fi-primary);
   }
   
   .cta-final .btn-light {
-    color: #0d6efd;
+    color: var(--fi-primary);
     font-weight: 600;
   }
   
@@ -73,8 +193,34 @@ body {
   }
   
   .contacto .card {
-    border: none;
-    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    border: 1px solid rgb(134 134 134 / 35%);
+    border-radius: 8px;
+    box-shadow: 0 8px 22px rgb(0 0 0 / 8%);
+  }
+
+  .contacto .form-label {
+    color: var(--fi-black);
+    font-weight: 600;
+  }
+
+  .contacto .form-control {
+    border-color: rgb(134 134 134 / 60%);
+    border-radius: 6px;
+    padding: 0.7rem 0.85rem;
+  }
+
+  .contacto .form-control:focus {
+    border-color: var(--fi-primary);
+    box-shadow: 0 0 0 0.2rem rgb(107 124 255 / 28%);
+  }
+
+  .contacto .invalid-feedback {
+    color: var(--fi-primary);
+  }
+
+  .main-footer {
+    background: var(--fi-primary) !important;
+    color: var(--fi-white);
   }
   
   @media (max-width: 768px) {

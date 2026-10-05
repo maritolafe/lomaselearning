@@ -12,10 +12,17 @@ document.addEventListener("DOMContentLoaded", function () {
     ["nombre", "email", "curso", "celular", "mensaje"].forEach((id) => {
       const campo = document.getElementById(id); // Obtiene el input
       const feedback = campo.nextElementSibling; // Mensaje de error
+
+      // El celular es opcional; solo se valida si fue completado.
+      if (id === "celular" && !campo.value.trim()) {
+        campo.classList.remove("is-invalid");
+        return;
+      }
+
       // Si el campo está vacío
       if (!campo.value.trim()) {
         campo.classList.add("is-invalid"); // Marca el campo en rojo
-        if (id === "email") feedback.textContent = "Campo incompleto";
+        feedback.textContent = "Campo incompleto";
         valido = false;
       // Si el campo es email y el formato es incorrecto
       } else if (id === "email" && !/^\S+@\S+\.\S+$/.test(campo.value.trim())) {
@@ -33,8 +40,7 @@ document.addEventListener("DOMContentLoaded", function () {
       } else {
         // Si el campo es válido, quita el error
         campo.classList.remove("is-invalid");
-        if (id === "email" || id === "celular")
-          feedback.textContent = "Campo incompleto";
+        feedback.textContent = "Campo incompleto";
       }
     });
 
@@ -50,6 +56,11 @@ document.addEventListener("DOMContentLoaded", function () {
     const campo = document.getElementById(id);
     const feedback = campo.nextElementSibling;
     campo.addEventListener("input", function () {
+      if (id === "celular" && !campo.value.trim()) {
+        campo.classList.remove("is-invalid");
+        return;
+      }
+
       if (campo.value.trim()) {
         // Si el campo es email, valida el formato
         if (id === "email") {
@@ -69,5 +80,11 @@ document.addEventListener("DOMContentLoaded", function () {
         }
       }
     });
+
+    if (campo.tagName === "SELECT") {
+      campo.addEventListener("change", function () {
+        if (campo.value.trim()) campo.classList.remove("is-invalid");
+      });
+    }
   });
 });

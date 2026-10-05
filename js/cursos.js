@@ -19,6 +19,7 @@ function mostrarCursos(pagina) {
   const cursosPagina = cursos.slice(inicio, fin);
   const row = document.getElementById("courses-row");
   row.innerHTML = "";
+
   cursosPagina.forEach((curso, idx) => {
     // Usar datos de cursos_detalle.json para la card
     row.innerHTML += `
@@ -32,13 +33,23 @@ function mostrarCursos(pagina) {
             <button class="btn btn-secondary mt-auto ver-propuesta" data-id="${
               curso.id
             }" data-curso="${curso.titulo}" data-idx="${
-      inicio + idx
-    }">Ver propuesta</button>
+              inicio + idx
+            }">Ver propuesta</button>
           </div>
         </div>
       </div>
     `;
   });
+
+  // Completar la pagina para conservar la misma distribucion visual.
+  const espaciosRestantes = cursosPorPagina - cursosPagina.length;
+  for (let i = 0; i < espaciosRestantes; i++) {
+    row.innerHTML += `
+      <div class="col-12 col-sm-6 col-lg-4 curso-invisible" aria-hidden="true">
+        <div class="card h-100" aria-hidden="true"></div>
+      </div>
+    `;
+  }
 
   // Agregar eventos para los botones "Ver propuesta"
   setTimeout(() => {

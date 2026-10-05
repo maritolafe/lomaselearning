@@ -1,8 +1,8 @@
 [
   {
     "id": "programacion",
-    "img": "curso1.jpg",
-    "imgHeader": "curso1-header.jpg",
+    "img": "fotos/Espacio creativo para aprender desarrollo web.png",
+    "imgHeader": "fotos/Espacio creativo para aprender desarrollo web.png",
     "titulo": "Programación Web",
     "subtitulo": "¡Conviértete en desarrollador web profesional!",
     "descripcion": "Aprende a crear sitios y aplicaciones web modernas desde cero, usando las tecnologías más demandadas del mercado.",
@@ -38,8 +38,8 @@
   },
   {
     "id": "marketing-digital",
-    "img": "curso1.jpg",
-    "imgHeader": "curso2-header.jpg",
+    "img": "fotos/Espacio Creativo de Marketing Digital.png",
+    "imgHeader": "fotos/Espacio Creativo de Marketing Digital.png",
     "titulo": "Marketing Digital",
     "subtitulo": "Domina las estrategias digitales que usan las grandes marcas.",
     "descripcion": "Aprende a crear campañas efectivas en redes sociales, email y Google Ads para potenciar cualquier negocio.",
@@ -71,8 +71,8 @@
   },
   {
     "id": "diseno-grafico",
-    "imgHeader": "curso3-header.jpg",
-    "img": "curso1.jpg",
+    "img": "fotos/Espacio creativo de diseño gráfico.png",
+    "imgHeader": "fotos/Espacio creativo de diseño gráfico.png",
     "titulo": "Diseño Gráfico",
     "subtitulo": "¡Crea diseños profesionales que impacten!",
     "descripcion": "Aprende a diseñar logos, folletos, banners y todo tipo de material gráfico con las herramientas más utilizadas en la industria.",
@@ -104,8 +104,8 @@
   },
   {
     "id": "excel-avanzado",
-    "img": "curso1.jpg",
-    "imgHeader": "curso1-header.jpg",
+    "img": "fotos/Espacio de Excel avanzado y análisis de datos.png",
+    "imgHeader": "fotos/Espacio de Excel avanzado y análisis de datos.png",
     "titulo": "Excel Avanzado",
     "subtitulo": "¡Domina Excel como un profesional!",
     "descripcion": "Aprende fórmulas avanzadas, macros, tablas dinámicas y automatización para optimizar tu trabajo diario.",
@@ -137,8 +137,8 @@
   },
   {
     "id": "fotografia-digital",
-    "img": "curso1.jpg",
-    "imgHeader": "curso2-header.jpg",
+    "img": "fotos/Espacio creativo de fotografía y edición.png",
+    "imgHeader": "fotos/Espacio creativo de fotografía y edición.png",
     "titulo": "Fotografía Digital",
     "subtitulo": "¡Captura momentos únicos con tu cámara!",
     "descripcion": "Aprende técnicas de composición, iluminación y edición para crear fotografías profesionales.",
@@ -170,8 +170,8 @@
   },
   {
     "id": "ingles-basico",
-    "img": "curso1.jpg",
-    "imgHeader": "curso3-header.jpg",
+    "img": "fotos/Aprende inglés con Londres y color.png",
+    "imgHeader": "fotos/Aprende inglés con Londres y color.png",
     "titulo": "Inglés Básico",
     "subtitulo": "¡Aprende inglés de forma práctica y divertida!",
     "descripcion": "Desarrolla las habilidades básicas de comunicación en inglés para el trabajo y viajes.",
@@ -203,8 +203,8 @@
   },
   {
     "id": "redes-sociales",
-    "img": "curso1.jpg",
-    "imgHeader": "curso1-header.jpg",
+    "img": "fotos/Espacio creativo de redes sociales.png",
+    "imgHeader": "fotos/Espacio creativo de redes sociales.png",
     "titulo": "Redes Sociales",
     "subtitulo": "¡Potencia tu presencia en redes sociales!",
     "descripcion": "Aprende a crear contenido viral, gestionar comunidades y monetizar tus redes sociales.",
@@ -236,8 +236,8 @@
   },
   {
     "id": "impresion-3d",
-    "img": "curso1.jpg",
-    "imgHeader": "curso2-header.jpg",
+    "img": "fotos/Taller creativo de impresión 3D.png",
+    "imgHeader": "fotos/Taller creativo de impresión 3D.png",
     "titulo": "Impresión 3D",
     "subtitulo": "¡Imprime tus ideas en 3D!",
     "descripcion": "Aprende a diseñar e imprimir objetos 3D desde cero, desde la idea hasta el producto final.",
