@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded', function() {
       document.getElementById(
         "curso-header"
       ).style.backgroundImage = `url('${curso.imgHeader}')`;
-      document.getElementById("curso-titulo").textContent = curso.titulo;
+      document.getElementById("curso-titulo").textContent = curso.nombre;
       document.getElementById("curso-subtitulo").textContent = curso.subtitulo;
       
       // Descripción
@@ -36,7 +36,7 @@ document.addEventListener('DOMContentLoaded', function() {
       // Info
       document.getElementById("curso-modalidad").textContent = curso.modalidad;
       document.getElementById("curso-duracion").textContent = curso.duracion;
-      document.getElementById("curso-inicio").textContent = curso.inicio;
+      document.getElementById("curso-inicio").textContent = curso.estado;
       document.getElementById("curso-certificacion").textContent = curso.certificacion;
       
       // Precio y formas de pago
@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', function() {
       }
       
       // Setear el nombre del curso en el campo oculto
-      document.getElementById("curso-nombre-hidden").value = curso.titulo;
+      document.getElementById("curso-nombre-hidden").value = curso.nombre;
     })
     .catch(error => {
       console.error('Error al cargar los datos del curso:', error);

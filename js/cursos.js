@@ -7,6 +7,7 @@ document.addEventListener("DOMContentLoaded", function () {
       mostrarCursos(paginaActual);
       crearPaginador();
       cargarOpcionesCurso();
+      actualizarEstadisticas(data);
     });
 });
 let cursos = [];
@@ -21,18 +22,26 @@ function mostrarCursos(pagina) {
   row.innerHTML = "";
 
   cursosPagina.forEach((curso, idx) => {
-    // Usar datos de cursos_detalle.json para la card
+    const imagen = curso.img || "fotos/Estudiante en línea con laptop y gráficos azules.png";
+    const resumen = curso.subtitulo || curso.descripcion || "";
+    const detalles = [curso.modalidad, curso.duracion, curso.cursada]
+      .filter(Boolean)
+      .join(" · ");
     row.innerHTML += `
       <div class="col-12 col-sm-6 col-lg-4">
         <div class="card h-100 shadow">
-          <img src="${curso.img}" class="card-img-top" alt="${curso.titulo}">
+          <img src="${imagen}" class="card-img-top" alt="${curso.nombre}" loading="lazy">
           <div class="card-body d-flex flex-column">
-            <h5 class="card-title">${curso.titulo}</h5>
-            <p class="card-text">${curso.subtitulo || ""}</p>
-            <p class="card-text">Duración: ${curso.duracion}</p>
+            <div class="d-flex flex-wrap gap-2 mb-2">
+              <span class="badge text-bg-primary">${curso.tipo}</span>
+              ${curso.estado ? `<span class="badge text-bg-light text-wrap text-start">${curso.estado}</span>` : ""}
+            </div>
+            <h5 class="card-title">${curso.nombre}</h5>
+            <p class="card-text">${resumen}</p>
+            ${detalles ? `<p class="card-text small text-muted">${detalles}</p>` : ""}
             <button class="btn btn-secondary mt-auto ver-propuesta" data-id="${
               curso.id
-            }" data-curso="${curso.titulo}" data-idx="${
+            }" data-curso="${curso.nombre}" data-idx="${
               inicio + idx
             }">Ver propuesta</button>
           </div>
@@ -97,10 +106,38 @@ function cargarOpcionesCurso() {
   // Agregar opciones para cada curso
   cursos.forEach((curso) => {
     const option = document.createElement("option");
-    option.value = curso.titulo;
-    option.textContent = curso.titulo;
+    option.value = curso.nombre;
+    option.textContent = curso.nombre;
     selectCurso.appendChild(option);
   });
+}
+
+function actualizarEstadisticas(ofertas) {
+  const formato = new Intl.NumberFormat("es-AR");
+  const cantidadDiplomaturas = ofertas.filter(
+    (oferta) => oferta.tipo === "Diplomatura"
+  ).length;
+  const cantidadCursos = ofertas.filter(
+    (oferta) => oferta.tipo === "Curso"
+  ).length;
+
+  document.getElementById("stat-diplomaturas").textContent =
+    formato.format(cantidadDiplomaturas);
+  document.getElementById("stat-cursos").textContent =
+    formato.format(cantidadCursos);
+
+  fetch("js/estadisticas.json")
+    .then((res) => res.json())
+    .then((estadisticas) => {
+      const alumnos = estadisticas.resumenGeneral?.totalUsuarios;
+      if (Number.isFinite(alumnos)) {
+        document.getElementById("stat-alumnos").textContent =
+          formato.format(alumnos);
+      }
+    })
+    .catch(() => {
+      document.getElementById("stat-alumnos").textContent = "—";
+    });
 }
 
 // Función para seleccionar curso automáticamente

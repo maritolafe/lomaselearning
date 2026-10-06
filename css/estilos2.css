@@ -62,6 +62,30 @@
     border-color: var(--fi-blue) !important;
   }
 
+  .main-header {
+    background-color: var(--fi-primary);
+    padding: 0.75rem 0;
+  }
+
+  .main-header .container {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+  }
+
+  .logo-link {
+    display: inline-block;
+    line-height: 0;
+  }
+
+  .main-header .logo {
+    display: block;
+    width: min(340px, 45vw);
+    max-height: 70px;
+    height: auto;
+    object-fit: contain;
+  }
+
   .curso-header {
     min-height: 320px;
     background-position: center;
@@ -191,6 +215,52 @@
   .cta-final .btn-success {
     font-weight: 600;
   }
+
+  .docente-perfil {
+    display: grid;
+    grid-template-columns: minmax(180px, 250px) minmax(0, 1fr);
+    gap: 2rem;
+    align-items: start;
+    max-width: 960px;
+    margin-inline: auto;
+  }
+
+  .docente-foto {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 6px;
+    background: var(--fi-white);
+  }
+
+  .docente-perfil h3,
+  .docente-perfil h4 {
+    color: var(--fi-white);
+  }
+
+  .docente-perfil h4 {
+    font-size: 1rem;
+  }
+
+  .docente-titulo {
+    color: rgb(255 255 255 / 80%);
+  }
+
+  .docente-datos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem 2rem;
+    margin-top: 1.5rem;
+  }
+
+  .docente-datos ul {
+    padding-left: 1.2rem;
+    margin-bottom: 0;
+  }
+
+  .docente-areas-wrap {
+    grid-column: 1 / -1;
+  }
   
   .contacto .card {
     border: 1px solid rgb(134 134 134 / 35%);
@@ -224,6 +294,10 @@
   }
   
   @media (max-width: 768px) {
+    .main-header .logo {
+      width: min(320px, 90vw);
+    }
+
     .curso-header {
       min-height: 200px;
       padding: 40px 0 30px 0;
@@ -233,5 +307,19 @@
     }
     .info-curso .card {
       margin-bottom: 1.2rem;
+    }
+    .docente-perfil {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+    .docente-foto {
+      width: min(100%, 220px);
+      justify-self: center;
+    }
+    .docente-datos {
+      grid-template-columns: 1fr;
+    }
+    .docente-areas-wrap {
+      grid-column: auto;
     }
   } 

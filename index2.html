@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Curso Específico - Plataforma de Cursos Online</title>
+    <title>Oferta Académica - Plataforma de Cursos Online</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -14,16 +14,31 @@
     <link rel="stylesheet" href="css/estilos2.css" />
   </head>
   <body>
+    <header class="main-header">
+      <div class="container">
+        <a class="logo-link" href="index.html" aria-label="Volver a la página principal">
+          <img
+            src="logo/logo.png"
+            alt="Facultad de Ingeniería de la Universidad Nacional de Lomas de Zamora"
+            class="logo"
+          />
+        </a>
+      </div>
+    </header>
     <!-- Encabezado con imagen de fondo e info destacada -->
     <header
       id="curso-header"
       class="curso-header d-flex align-items-center justify-content-center text-white"
     >
       <div class="container text-center bg-dark bg-opacity-50 rounded-4 py-4">
+        <div class="d-flex flex-wrap justify-content-center gap-2 mb-2">
+          <span id="curso-tipo" class="badge text-bg-light"></span>
+          <span id="curso-estado" class="badge text-bg-light text-wrap"></span>
+        </div>
         <h1 id="curso-titulo" class="display-4 fw-bold">Cargando...</h1>
         <p id="curso-subtitulo" class="lead">Cargando...</p>
         <a href="#inscripcion" class="btn btn-primary btn-lg mt-3"
-          >Inscribirme</a
+          >Consultar o inscribirme</a
         >
       </div>
     </header>
@@ -36,11 +51,11 @@
             <h2 class="mb-3">Descripción general</h2>
             <p id="curso-descripcion">Cargando...</p>
             <ul class="list-unstyled mb-2">
-              <li>
+              <li id="curso-publico-wrap">
                 <strong>Público objetivo:</strong>
                 <span id="curso-publico">Cargando...</span>
               </li>
-              <li>
+              <li id="curso-diferencial-wrap">
                 <strong>Valor diferencial:</strong>
                 <span id="curso-diferencial">Cargando...</span>
               </li>
@@ -51,7 +66,7 @@
     </section>
 
     <!-- ¿Qué vas a aprender? -->
-    <section class="aprendizaje bg-light py-5">
+    <section id="curso-aprendizaje" class="aprendizaje bg-light py-5">
       <div class="container">
         <h2 class="text-center mb-4">¿Qué vas a aprender?</h2>
         <div class="row justify-content-center">
@@ -68,7 +83,7 @@
     <section class="info-curso py-5">
       <div class="container">
         <div class="row g-4 justify-content-center">
-          <div class="col-md-3">
+          <div id="curso-modalidad-wrap" class="col-md-3">
             <div class="card text-center h-100">
               <div class="card-body">
                 <h5 class="card-title">Modalidad</h5>
@@ -76,7 +91,7 @@
               </div>
             </div>
           </div>
-          <div class="col-md-3">
+          <div id="curso-duracion-wrap" class="col-md-3">
             <div class="card text-center h-100">
               <div class="card-body">
                 <h5 class="card-title">Duración</h5>
@@ -84,7 +99,15 @@
               </div>
             </div>
           </div>
-          <div class="col-md-3">
+          <div id="curso-cursada-wrap" class="col-md-3">
+            <div class="card text-center h-100">
+              <div class="card-body">
+                <h5 class="card-title">Cursada</h5>
+                <p id="curso-cursada" class="card-text">Cargando...</p>
+              </div>
+            </div>
+          </div>
+          <div id="curso-inicio-wrap" class="col-md-3">
             <div class="card text-center h-100">
               <div class="card-body">
                 <h5 class="card-title">Inicio</h5>
@@ -92,7 +115,7 @@
               </div>
             </div>
           </div>
-          <div class="col-md-3">
+          <div id="curso-certificacion-wrap" class="col-md-3">
             <div class="card text-center h-100">
               <div class="card-body">
                 <h5 class="card-title">Certificación</h5>
@@ -105,7 +128,7 @@
     </section>
 
     <!-- Precio y formas de pago -->
-    <section class="precio-pago py-5 bg-light">
+    <section id="curso-precio-section" class="precio-pago py-5 bg-light">
       <div class="container text-center">
         <h2 class="mb-3">Precio</h2>
         <div id="curso-precio" class="display-4 fw-bold mb-3">Cargando...</div>
@@ -119,7 +142,7 @@
     </section>
 
     <!-- Testimonios o beneficios finales -->
-    <section class="testimonios py-5">
+    <section id="curso-testimonios-section" class="testimonios py-5">
       <div class="container">
         <div class="row justify-content-center">
           <div class="col-md-8" id="curso-testimonios">
@@ -129,17 +152,34 @@
       </div>
     </section>
 
-    <!-- Llamado a la acción final -->
-    <section class="cta-final py-5 bg-primary text-white text-center">
+    <!-- Perfil docente de la oferta -->
+    <section id="curso-docente-section" class="cta-final py-5 bg-primary text-white">
       <div class="container">
-        <h2 class="mb-3">¿Listo para inscribirte?</h2>
-        <!-- <a href="#inscripcion" class="btn btn-light btn-lg"
-          >Inscribirme ahora</a>
-        <a
-          href="https://wa.me/5491123456789"
-          target="_blank"
-          class="btn btn-success btn-lg ms-3"
-          ><span style="font-size: 1.2em">💬</span> Consultar por WhatsApp</a> -->
+        <h2 class="mb-2 text-center text-white">Equipo docente</h2>
+        <p class="text-center mb-4">Perfil ficticio de demostración</p>
+        <article class="docente-perfil">
+          <img id="docente-foto" class="docente-foto" src="" alt="" />
+          <div>
+            <h3 id="docente-nombre" class="text-white mb-1"></h3>
+            <p id="docente-titulo" class="docente-titulo mb-1"></p>
+            <p id="docente-rol" class="fw-semibold mb-3"></p>
+            <p id="docente-descripcion" class="mb-0"></p>
+            <div class="docente-datos">
+              <div>
+                <h4>Formación relevante</h4>
+                <ul id="docente-formacion"></ul>
+              </div>
+              <div>
+                <h4>Experiencia relevante</h4>
+                <p id="docente-experiencia"></p>
+              </div>
+              <div class="docente-areas-wrap">
+                <h4>Áreas de especialización</h4>
+                <ul id="docente-areas"></ul>
+              </div>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 

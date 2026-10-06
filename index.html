@@ -17,7 +17,7 @@
         <nav>
           <ul class="nav-menu">
             
-            <li><a href="#seccion2">Cursos</a></li>
+            <li><a href="#seccion2">Oferta académica</a></li>
             <li><a href="#seccion4">consultas</a></li>
             <li><a href="#footer">Contacto</a></li>
           </ul>
@@ -54,7 +54,7 @@
 
     <section class="seccion2">
       <div class="container">
-        <h2>Cursos destacados</h2>
+        <h2>Oferta académica</h2>
         <div id="courses-row" class="row g-4">
           <!-- Las tarjetas de cursos se insertarán aquí con JS -->
         </div>
@@ -67,18 +67,60 @@
 
     <section class="features">
       <div class="container">
+        <p class="features-kicker">Formación para tu desarrollo</p>
         <h2>¿Por qué elegirnos?</h2>
         <ul class="features-list">
-          <li>🎓 Certificados digitales</li>
-          <li>🕐 Acceso 24/7</li>
-          <li>👨‍🏫 Soporte de tutores</li>
-          <li>💻 Campus virtual intuitivo</li>
+          <li>
+            <span class="feature-icon" aria-hidden="true">🎓</span>
+            <div>
+              <h3>Certificados digitales</h3>
+              <p>Reconocé tus aprendizajes con una constancia digital.</p>
+            </div>
+          </li>
+          <li>
+            <span class="feature-icon" aria-hidden="true">🕐</span>
+            <div>
+              <h3>Acceso 24/7</h3>
+              <p>Organizá el estudio según tus tiempos y actividades.</p>
+            </div>
+          </li>
+          <li>
+            <span class="feature-icon" aria-hidden="true">👨‍🏫</span>
+            <div>
+              <h3>Soporte de tutores</h3>
+              <p>Contá con acompañamiento durante tu formación.</p>
+            </div>
+          </li>
+          <li>
+            <span class="feature-icon" aria-hidden="true">💻</span>
+            <div>
+              <h3>Campus virtual intuitivo</h3>
+              <p>Encontrá contenidos y actividades en un mismo espacio.</p>
+            </div>
+          </li>
         </ul>
+        <div class="features-stats" aria-label="La oferta en números">
+          <div class="feature-stat">
+            <strong id="stat-alumnos">10</strong>
+            <span>alumnos registrados</span>
+          </div>
+          <div class="feature-stat">
+            <strong id="stat-diplomaturas">8</strong>
+            <span>diplomaturas en oferta</span>
+          </div>
+          <div class="feature-stat">
+            <strong id="stat-cursos">15</strong>
+            <span>cursos en oferta</span>
+          </div>
+        </div>
+        <p class="features-note">
+          Alumnos según el registro disponible; cursos y diplomaturas según la oferta actual.
+        </p>
       </div>
     </section>
     <section class="seccion4" id="seccion4">
       <div class="container py-5">
-        <h2 class="mb-4">Consulta sobre cursos</h2>
+        <h2 class="mb-4">Consulta sobre cursos y diplomaturas</h2>
         <form id="consultaForm" action="php/guardar_solicitud.php" method="POST" novalidate>
           <input type="hidden" name="tipo" value="consulta" />
           <input type="hidden" name="origen" value="index.html" />
@@ -93,7 +135,7 @@
             <div class="invalid-feedback">Campo incompleto</div>
           </div>
           <div class="form-field">
-            <label for="curso" class="form-label">Curso a consultar</label>
+            <label for="curso" class="form-label">Oferta a consultar</label>
             <select class="form-control" id="curso" name="curso" required >
               <option value="">Selecciona un curso</option>
               <!-- Las opciones se cargarán dinámicamente con JavaScript -->
